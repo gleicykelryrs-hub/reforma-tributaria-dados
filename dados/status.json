@@ -1,12 +1,12 @@
 {
  "aprovada": true,
- "sincronizadoEm": "2026-12-30",
- "conferidoEm": "2026-12-30T20:23:36.675Z",
- "versao": "V0074",
- "dataBase": "2026-11-26",
- "release": "1.7.3",
- "commit": "0d4b073da96d",
- "commitData": "2026-11-26",
+ "sincronizadoEm": "2026-12-31",
+ "conferidoEm": "2026-12-31T17:15:00.966Z",
+ "versao": "V0078",
+ "dataBase": "2026-12-31",
+ "release": "1.8.0",
+ "commit": "ff5ac61d7cc3",
+ "commitData": "2026-12-31",
  "classificacoes": 173,
  "testes": {
   "casos": 18,
@@ -19,9 +19,19 @@
  "mudou": {
   "novas": [],
   "removidas": [],
-  "alteradas": []
+  "alteradas": [
+   "221001",
+   "221002",
+   "221003",
+   "221004",
+   "010001",
+   "010002"
+  ]
  },
- "alertas": [],
+ "alertas": [
+  "A base oficial passou a trazer alíquota de referência para 2027 em diante: CBS 10.4% a partir de 2027-01-01; IBSUF 0.05% a partir de 2027-01-01; IBSMun 0.05% a partir de 2027-01-01. Revisar os parâmetros do sistema.",
+  "Tabela de classificações alterada: 0 novas, 0 removidas, 6 alteradas."
+ ],
  "aliquotasReferencia": [
   {
    "tributo": "CBS",
@@ -40,7 +50,25 @@
    "valor": 0,
    "inicio": "2026-01-01",
    "fim": "2026-12-31"
+  },
+  {
+   "tributo": "CBS",
+   "valor": 10.4,
+   "inicio": "2027-01-01",
+   "fim": "2027-12-31"
+  },
+  {
+   "tributo": "IBSUF",
+   "valor": 0.05,
+   "inicio": "2027-01-01",
+   "fim": "2027-12-31"
+  },
+  {
+   "tributo": "IBSMun",
+   "valor": 0.05,
+   "inicio": "2027-01-01",
+   "fim": "2027-12-31"
   }
  ],
- "emUso": "V0074"
+ "emUso": "V0078"
 }
